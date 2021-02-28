@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/lochnessdragon/OriginsPlus/wiki)
 
 For Players:
 - List of Origins
