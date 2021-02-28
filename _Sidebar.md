@@ -4,5 +4,5 @@ For Players:
 - [List of Origins](https://github.com/lochnessdragon/OriginsPlus/wiki/List-of-Origins)
 
 For Developers:
-- List of Powers
-- List of Power Types
+- [List of Powers](https://github.com/lochnessdragon/OriginsPlus/wiki/List-of-Powers)
+- [List of Power Types]()
