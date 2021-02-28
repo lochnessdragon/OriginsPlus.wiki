@@ -3,5 +3,5 @@
 - [Dwarf](https://github.com/lochnessdragon/OriginsPlus/wiki/Dwarf-Origin)
 - [Icicle](https://github.com/lochnessdragon/OriginsPlus/wiki/Icicle-Origin)
 - [Monke](https://github.com/lochnessdragon/OriginsPlus/wiki/Monke-Origin)
-- [Wyvern]()
+- [Wyvern](https://github.com/lochnessdragon/OriginsPlus/wiki/Wyvern-Origin)
 - [Zombified]()
