@@ -4,4 +4,4 @@
 - [Icicle](https://github.com/lochnessdragon/OriginsPlus/wiki/Icicle-Origin)
 - [Monke](https://github.com/lochnessdragon/OriginsPlus/wiki/Monke-Origin)
 - [Wyvern](https://github.com/lochnessdragon/OriginsPlus/wiki/Wyvern-Origin)
-- [Zombified]()
+- [Zombified](https://github.com/lochnessdragon/OriginsPlus/wiki/Zombified-Origin)
