@@ -1,0 +1,5 @@
+# Modify Snowball Damage
+```originsplus:modify_snowball_damage```: Changes how much damage a snowball deals when thrown.
+
+**Fields**:
+- ```modifier```
