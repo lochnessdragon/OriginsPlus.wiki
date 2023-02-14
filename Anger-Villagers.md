@@ -1,2 +1,0 @@
-# Anger Villagers Power
-stub
