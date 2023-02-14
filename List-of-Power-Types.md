@@ -1,6 +1,6 @@
 # Origins+: Added Power Types
-- Scale ```originsplus:scale```
-- Modify Block Drops ```originsplus:modify_block_drops```
+- [Scale](https://github.com/lochnessdragon/OriginsPlus/wiki/Scale-Power-Type) ```originsplus:scale```
+- [Modify Block Drops](https://github.com/lochnessdragon/OriginsPlus/wiki/Modify-Block-Drops-Power-Type) ```originsplus:modify_block_drops```
 - Grapple ```originsplus:grapple```
 - Explode ```originsplus:explode```
 - Block Player Sleep ```originsplus:block_player_sleep```
