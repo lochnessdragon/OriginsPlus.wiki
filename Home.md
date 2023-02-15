@@ -57,4 +57,4 @@ Welcome to the OriginsPlus wiki!
 - [Frost Walker](https://github.com/lochnessdragon/OriginsPlus/wiki/Frost-Walker-Power-Type) ```originsplus:frost_walker```
 
 ### [List of Entity Conditions](https://github.com/lochnessdragon/OriginsPlus/wiki/List-of-Entity-Conditions)
-- [Entites in Range](https://github.com/lochnessdragon/OriginsPlus/wiki/Entities-in-Range-Condition): ```originsplus:entities_in_range```
+* [Entites in Radius](https://github.com/lochnessdragon/OriginsPlus/wiki/Entities-in-Radius-Condition): ```originsplus:entities_in_radius```
