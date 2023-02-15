@@ -1,5 +1,5 @@
 # Block Player Sleep
-```originsplus:block_player_sleep```: This power will prevent the player it affects from sleeping
+```originsplus:block_player_sleep```: This power will prevent other players from sleeping
 
 **Fields**:
-- ```count_player_towards_sleep_goal```:
+- ```count_player_towards_sleep_goal```: ```bool``` - *If true, this player will count towards the sleep goal and therefore night will not be turned into day.*
