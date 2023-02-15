@@ -55,3 +55,6 @@ Welcome to the OriginsPlus wiki!
 - [Improve Spawners](https://github.com/lochnessdragon/OriginsPlus/wiki/Improve-Spawners-Power-Type) ```originsplus:improve_spawners```
 - [Modify Snowball Damage](https://github.com/lochnessdragon/OriginsPlus/wiki/Modify-Snowball-Damage-Power-Type) ```originsplus:modify_snowball_damage```
 - [Frost Walker](https://github.com/lochnessdragon/OriginsPlus/wiki/Frost-Walker-Power-Type) ```originsplus:frost_walker```
+
+### [List of Entity Conditions](https://github.com/lochnessdragon/OriginsPlus/wiki/List-of-Entity-Conditions)
+- [Entites in Range](https://github.com/lochnessdragon/OriginsPlus/wiki/Entities-in-Range-Condition): ```originsplus:entities_in_range```
